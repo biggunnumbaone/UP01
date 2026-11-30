@@ -1,7 +1,0 @@
-fastapi
-uvicorn
-psycopg[binary]
-python-docx
-openpyxl
-reportlab
-requests
